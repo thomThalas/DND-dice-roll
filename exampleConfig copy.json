@@ -1,0 +1,156 @@
+{
+    "$schema": "./schema.json",
+    "savingThrow":
+    [
+        {
+            "name": "Strength",
+            "bonus": [9]
+        },
+        {
+            "name": "Dexterity",
+            "bonus": [3]
+        },
+        {
+            "name": "Constitution",
+            "bonus": [7]
+        },
+        {
+            "name": "Intelligence",
+            "bonus": [0]
+        },
+        {
+            "name": "Wisdom",
+            "bonus": [1]
+        },
+        {
+            "name": "Charisma",
+            "bonus": [2]
+        }
+    ],
+    "hit":
+    [
+        {
+            "name": "CursedGreatAxe",
+            "bonus": [11]
+        },
+        {
+            "name": "HandGun",
+            "bonus": [6]
+        }
+    ],
+    "damage":
+    [
+        {
+            "name": "CursedGreatAxe",
+            "bonus": [8],
+            "dice": [[1,12]]
+        },
+        {
+            "name": "HandGun",
+            "bonus": [3],
+            "dice": [[1, 10]]
+        }
+    ],
+    "skill":[
+        {
+            "name": "Acrobatics",
+            "bonus": [6]
+        },
+        {
+            "name": "Animal Handeling",
+            "bonus": [1]
+        },
+        {
+            "name": "Arcana",
+            "bonus": [0]
+        },
+        {
+            "name": "Athletics",
+            "bonus": [9]
+        },
+        {
+            "name": "Deception",
+            "bonus": [2]
+        },
+        {
+            "name": "History",
+            "bonus": [0]
+        },
+        {
+            "name": "Insight",
+            "bonus": [1]
+        },
+        {
+            "name": "Intimidation",
+            "bonus": [5]
+        },
+        {
+            "name": "Investigation",
+            "bonus": [0]
+        },
+        {
+            "name": "Medicine",
+            "bonus": [1]
+        },
+        {
+            "name": "Nature",
+            "bonus": [0]
+        },
+        {
+            "name": "Perception",
+            "bonus": [4]
+        },
+        {
+            "name": "Performance",
+            "bonus": [2]
+        },
+        {
+            "name": "Persuasion",
+            "bonus": [2]
+        },
+        {
+            "name": "Religion",
+            "bonus": [0]
+        },
+        {
+            "name": "Sleight of hand",
+            "bonus": [3]
+        },
+        {
+            "name": "Stealth",
+            "bonus": [3]
+        },
+        {
+            "name": "Survival",
+            "bonus": [1]
+        }
+    ],
+    "items":
+    [
+        {
+            "name": "bandages",
+            "bonus": [0],
+            "dice": [[4, 4]]
+        }
+    ],
+    "settings":
+    {
+        "binds":[
+            "hit",
+            "damage",
+            "savingThrow",
+            "skill",
+            "items"
+        ],
+        "animation": "RANDOM_NUMBERS",
+        "animationSpeed": 1.25,
+        "gui":
+        {
+            "currentDiceSizeMul": 1.5,
+            "diceResultSizeMul": 1.0,
+            "searchSizeMul": 1.2,
+            "tabsSizeMul": 1
+        },
+        "searchType": "FLEXIBLE"
+    }
+}

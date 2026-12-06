@@ -4,15 +4,15 @@
     [
         {
             "name": "Strength",
-            "bonus": [9]
+            "bonus": [13]
         },
         {
             "name": "Dexterity",
-            "bonus": [3]
+            "bonus": [11]
         },
         {
             "name": "Constitution",
-            "bonus": [7]
+            "bonus": [9]
         },
         {
             "name": "Intelligence",
@@ -31,30 +31,62 @@
     [
         {
             "name": "CursedGreatAxe",
-            "bonus": [11]
+            "bonus": [15]
         },
         {
             "name": "HandGun",
-            "bonus": [6]
+            "bonus": [11]
+        },
+        {
+            "name": "Katana",
+            "bonus": [15]
+        },
+        {
+            "name": "Chain",
+            "bonus": [13]
+        },
+        {
+            "name": "Revolver",
+            "bonus": [11]
         }
     ],
     "damage":
     [
         {
             "name": "CursedGreatAxe",
-            "bonus": [8],
+            "bonus": [12],
             "dice": [[1,12]]
         },
         {
             "name": "HandGun",
-            "bonus": [3],
+            "bonus": [8],
             "dice": [[1, 10]]
+        },
+        {
+            "name": "Katana",
+            "bonus": [12],
+            "dice": [[2, 8]]
+        },
+        {
+            "name": "Versatile Katana",
+            "bonus": [12],
+            "dice": [[1, 10]]
+        },
+        {
+            "name": "Chain",
+            "bonus": [10],
+            "dice": [[1, 8]]
+        },
+        {
+            "name": "Revolver",
+            "bonus": [8],
+            "dice": [[2, 8]]
         }
     ],
     "skill":[
         {
             "name": "Acrobatics",
-            "bonus": [6]
+            "bonus": [11]
         },
         {
             "name": "Animal Handeling",
@@ -66,7 +98,7 @@
         },
         {
             "name": "Athletics",
-            "bonus": [9]
+            "bonus": [13]
         },
         {
             "name": "Deception",
@@ -114,11 +146,11 @@
         },
         {
             "name": "Sleight of hand",
-            "bonus": [3]
+            "bonus": [8]
         },
         {
             "name": "Stealth",
-            "bonus": [3]
+            "bonus": [8]
         },
         {
             "name": "Survival",
